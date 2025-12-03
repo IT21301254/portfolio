@@ -28,7 +28,7 @@ export default function Hero() {
 
                     {/* Title */}
                     <h2 className="text-3xl md:text-4xl text-text-secondary mb-8 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-                        Quality Engineer | Full Stack Developer
+                        Quality Engineer
                     </h2>
 
                     {/* Description */}
