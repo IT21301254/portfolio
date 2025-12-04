@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
+// Updated: Quality Engineer title only
 export default function Hero() {
     const [mounted, setMounted] = useState(false);
 
